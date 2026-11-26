@@ -35,3 +35,13 @@ middle_3x3 = [row[start:end] for row in matrix[start:end]]
 print("\nMiddle 3x3 Matrix:")
 for row in middle_3x3:
     print(row)
+
+#select all even elements from an numpy array
+
+list_num = [1,2,3,4,5,6,7,8,9]
+
+k = np.array(list_num)
+print('\n',k)
+
+even_array = k[k%2==0]
+print(f'Even nums: {even_array}')
